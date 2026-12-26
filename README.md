@@ -10,15 +10,15 @@
 
 - 🌱 I’m currently learning **UI development**
 
-- 👨‍💻 Know about me at [MY PORTFOLIO](https://mathanmithun.neocities.org/mathan_mithun/)
+- 👨‍💻 Know about me at [MY PORTFOLIO](https://mathanraj.dev/)
 
 - 📝 I regularly write articles on [MY BLOG](https://mathanmithun.blogspot.com/?m=0)
 
 - 💬 Ask me about **front-end development**
 
-- 📫 Reach me at **mathanmithun8838@gmail.com**
+- 📫 Reach me at **themathanrajmurugesan@gmail.com**
 
-- 📄 See me CV [Download CV](https://mathanmithun.neocities.org/Mathanraj.pdf)
+- 📄 See me CV [Download CV](https://www.mathanraj.dev/assets/pdfs/mathanraj_murugesan_resume.pdf)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
