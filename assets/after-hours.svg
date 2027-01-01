@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 31 30" width="31" height="30" role="img" aria-label="">
 <title>
 </title>
+<g transform="translate(0 4) scale(0.6875)">
 <rect x="0" y="0" width="32" height="32" rx="10" fill="#7c3aed"/>
-<svg x="6" y="6" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon-star" aria-hidden="true">
+<svg x="5" y="5" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon-star" aria-hidden="true">
 <path d="M18 5h4">
 </path>
 <path d="M20 3v4">
@@ -10,4 +11,5 @@
 <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401">
 </path>
 </svg>
+</g>
 </svg>
