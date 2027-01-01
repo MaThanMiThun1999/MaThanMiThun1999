@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 440 343" width="440" height="343" role="img" aria-label="PromptArena | Browse prompts by AI model, see the images they produced and share your own prompts.">
+<title>PromptArena | Browse prompts by AI model, see the images they produced and share your own prompts.</title>
+<style>
+  text{font-family:Arial,Helvetica,sans-serif}
+  .mono{font-family:Consolas,'Liberation Mono',monospace}
+  .ink{fill:#09090b;color:#09090b}
+  .body{fill:#3f3f46;color:#3f3f46}
+  .accent{fill:#6d28d9;color:#6d28d9}
+  .line{stroke:#dfd5f6}
+  .paper{fill:#f8f6ff}
+  .soft{fill:#ede6ff}
+  @media (prefers-color-scheme:dark){
+    .ink{fill:#faf9ff;color:#faf9ff}
+    .body{fill:#ddd9e8;color:#ddd9e8}
+    .accent{fill:#c084fc;color:#c084fc}
+    .line{stroke:#382855}
+    .paper{fill:#110d1e}
+    .soft{fill:#28194a}
+  }
+  .white{fill:#ffffff;color:#fff}
+  .hint{fill:#ddd6fe;color:#ddd6fe}
+  @keyframes travel{to{stroke-dashoffset:-40}}
+  @keyframes tick{0%,15%{stroke-dashoffset:34}35%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:-34}}
+  @keyframes blink{50%{opacity:.25}}
+  @keyframes point{0%,12%,95%,100%{transform:translate(19px,16px)}42%,63%{transform:translate(-2px,-2px)}52%{transform:translate(-5px,-5px)}}
+  @keyframes press{0%,42%,60%,100%{fill:#7c3aed}50%{fill:#4817a1}}
+  @keyframes chart{0%,50%,100%{transform:scaleY(1)}24%{transform:scaleY(.32)}}
+  @keyframes dawn{0%,100%{transform:translateY(13px)}55%{transform:translateY(-10px)}}
+  .sunrise{animation:dawn 8s ease-in-out infinite}
+  .bar{animation:chart 5s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom}
+  .tap{animation:press 5.5s ease-in-out infinite}
+  .travel{animation:travel 3s linear infinite}
+  .tick{stroke-dasharray:34;animation:tick 5s ease-in-out -3s infinite}
+  .blink{animation:blink 1.8s ease-in-out infinite}
+  .point{animation:point 5.5s ease-in-out infinite}
+  @keyframes glint{0%,100%{transform:scale(1)}50%{transform:scale(.65) rotate(20deg)}}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+  .shine{transform-origin:center;transform-box:fill-box;animation:glint 4.2s ease-in-out infinite}
+  .float{animation:bob 5.2s ease-in-out infinite}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<clipPath id="bounds">
+<rect x="0" y="0" width="440" height="343" rx="21" fill="white"/>
+</clipPath>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="2" r="1.3" fill="#a281f3" opacity=".5"/>
+</pattern>
+<linearGradient id="purple" x2="1" y2="1">
+<stop stop-color="#ac64fa"/>
+<stop offset="1" stop-color="#6021d9"/>
+</linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2=".1" y2=".67">
+<stop stop-color="#5b2bbc"/>
+<stop offset="1" stop-color="#ffb9c4"/>
+</linearGradient>
+</defs>
+<g clip-path="url(#bounds)">
+<rect x="0" y="0" width="440" height="343" rx="21" fill="#f8f6ff" class="paper"/>
+    <rect x="0" y="0" width="440" height="186" rx="0" fill="url(#dots)" opacity=".35"/>
+    <g transform="translate(77 -1) scale(0.8)">
+  <g transform="translate(56 51) rotate(-13 80 62)">
+    <rect x="-4" y="-4" width="178" height="134" rx="14" fill="#7c3aed" stroke="#a480fc" stroke-width="1.5"/>
+    <rect x="3" y="3" width="164" height="120" rx="8" fill="none" stroke="#cbb9ee" stroke-opacity=".65"/>
+    <circle cx="32" cy="32" r="12" fill="#d8b4fe"/>
+    <path d="M3 93 40 55 73 88 92 76 131 123H10Q3 123 3 116Z" fill="#461b8d"/>
+  </g>
+  <g transform="translate(126 26) rotate(7 95 70)">
+    <rect x="-6" y="-6" width="200" height="148" rx="15" fill="#fff" stroke="#d2bcfa" stroke-width="1.5"/>
+    <rect x="0" y="0" width="188" height="136" rx="10" fill="url(#sky)"/>
+    <circle cx="110" cy="68" r="33" fill="#ffde87" class="sunrise"/>
+    <path d="M0 94 50 52 87 84 113 72 130 84 169 40 188 65V122H0Z" fill="#8343ca"/>
+    <path d="M0 99 48 69 89 100 129 95 169 70 188 90V124H0Z" fill="#4d1e91"/>
+    <path d="M0 106 27 97 72 114 127 103 173 82 188 86V126Q188 136 178 136H10Q0 136 0 126Z" fill="#200f48"/>
+    <g transform="translate(23 23) scale(0.6)">
+<path d="M0 -10C1.6 -2 2 -1.6 10 0C2 1.6 1.6 2 0 10C-1.6 2 -2 1.6 -10 0C-2 -1.6 -1.6 -2 0 -10Z" fill="#fff" class="shine"/>
+</g>
+    <g transform="translate(77 32) scale(0.4)">
+<path d="M0 -10C1.6 -2 2 -1.6 10 0C2 1.6 1.6 2 0 10C-1.6 2 -2 1.6 -10 0C-2 -1.6 -1.6 -2 0 -10Z" fill="#fbfaff"/>
+</g>
+    <g transform="translate(143 20) scale(0.5)">
+<path d="M0 -10C1.6 -2 2 -1.6 10 0C2 1.6 1.6 2 0 10C-1.6 2 -2 1.6 -10 0C-2 -1.6 -1.6 -2 0 -10Z" fill="#fbfaff"/>
+</g>
+  </g>
+  <g transform="translate(101 35) scale(1.7)">
+<path d="M0 -10C1.6 -2 2 -1.6 10 0C2 1.6 1.6 2 0 10C-1.6 2 -2 1.6 -10 0C-2 -1.6 -1.6 -2 0 -10Z" fill="#9333ea" class="shine"/>
+</g>
+  <g transform="translate(78 24) scale(0.8)">
+<path d="M0 -10C1.6 -2 2 -1.6 10 0C2 1.6 1.6 2 0 10C-1.6 2 -2 1.6 -10 0C-2 -1.6 -1.6 -2 0 -10Z" fill="#c084fc"/>
+</g>
+  <g transform="translate(325 135) scale(1.5)">
+<path d="M0 -10C1.6 -2 2 -1.6 10 0C2 1.6 1.6 2 0 10C-1.6 2 -2 1.6 -10 0C-2 -1.6 -1.6 -2 0 -10Z" fill="#ffc000" class="shine"/>
+</g>
+  <g class="float">
+    <rect x="45" y="155" width="244" height="48" rx="13" fill="#190c39" opacity=".2"/>
+    <rect x="45" y="150" width="244" height="48" rx="13" fill="#170d29" stroke="#ae84f9" stroke-width="1.6"/>
+    <svg x="60" y="164" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#d8b4fe" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles lucide-stars" aria-hidden="true">
+<path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z">
+</path>
+<path d="M20 2v4">
+</path>
+<path d="M22 4h-4">
+</path>
+<circle cx="4" cy="20" r="2">
+</circle>
+</svg>
+    <text x="92" y="180" font-size="17" font-weight="500" class="white" >Violet peaks at dusk</text>
+    <rect x="252" y="164" width="2" height="21" rx="1" fill="#c084fc" class="blink"/>
+  </g>
+</g>
+    <path aria-label="PromptArena" class="ink" transform="translate(24 221) scale(0.037)"  d="M175 -186V-304H320Q389 -304 423 -332Q457 -359 457 -425Q457 -483 425 -513Q394 -543 327 -543H175V-660H333Q396 -660 446 -645Q497 -631 534 -601Q571 -572 590 -527Q609 -482 609 -422Q609 -344 574 -292Q539 -239 471 -212Q402 -186 300 -186ZM67 0V-660H217V0ZM668 0V-255L668 -526H793L794 -341H812Q819 -412 838 -455Q857 -498 892 -518Q926 -538 976 -538Q986 -538 998 -537Q1009 -536 1024 -532L1018 -370Q1001 -378 982 -381Q964 -385 949 -385Q911 -385 884 -367Q856 -350 840 -317Q824 -283 819 -234V0ZM1310 14Q1231 14 1170 -17Q1110 -48 1076 -110Q1042 -172 1042 -264Q1042 -357 1076 -418Q1111 -480 1172 -510Q1232 -540 1310 -540Q1389 -540 1450 -509Q1510 -478 1545 -417Q1579 -355 1579 -263Q1579 -168 1544 -107Q1508 -45 1447 -16Q1386 14 1310 14ZM1314 -97Q1351 -97 1376 -115Q1402 -132 1414 -168Q1427 -203 1427 -254Q1427 -308 1413 -346Q1400 -383 1373 -403Q1346 -424 1306 -424Q1270 -424 1245 -406Q1219 -388 1206 -353Q1194 -318 1194 -266Q1194 -183 1225 -140Q1257 -97 1314 -97ZM1646 0V-329L1646 -526H1767L1767 -359H1785Q1798 -421 1820 -461Q1843 -501 1876 -521Q1909 -540 1954 -540Q2001 -540 2032 -519Q2063 -498 2080 -458Q2097 -418 2101 -359H2116Q2130 -423 2155 -462Q2180 -502 2216 -521Q2252 -540 2295 -540Q2339 -540 2371 -523Q2404 -506 2425 -473Q2447 -440 2458 -390Q2469 -340 2469 -274V0H2317V-256Q2317 -308 2309 -342Q2300 -377 2283 -394Q2265 -411 2237 -411Q2205 -411 2181 -388Q2158 -366 2145 -326Q2132 -285 2131 -232V0H1983V-254Q1983 -307 1974 -341Q1965 -376 1947 -393Q1929 -411 1901 -411Q1869 -411 1846 -389Q1823 -367 1810 -326Q1798 -286 1797 -231V0ZM2556 165 2556 -271 2556 -526H2682L2682 -376L2698 -374Q2708 -430 2731 -467Q2754 -504 2789 -522Q2825 -540 2873 -540Q2941 -540 2990 -507Q3039 -473 3065 -410Q3091 -348 3091 -261Q3091 -179 3067 -117Q3044 -56 2996 -21Q2949 14 2880 14Q2831 14 2797 -5Q2762 -23 2739 -59Q2716 -94 2702 -145L2685 -145Q2691 -117 2696 -89Q2701 -60 2704 -33Q2707 -6 2707 19V165ZM2826 -107Q2861 -107 2885 -126Q2909 -146 2922 -180Q2934 -215 2934 -259Q2934 -307 2921 -341Q2908 -376 2883 -396Q2858 -415 2824 -415Q2794 -415 2772 -402Q2750 -389 2735 -367Q2721 -345 2714 -320Q2707 -294 2707 -269V-251Q2707 -230 2712 -209Q2717 -189 2727 -171Q2738 -152 2752 -138Q2767 -123 2785 -115Q2804 -107 2826 -107ZM3361 12Q3270 12 3227 -35Q3185 -83 3185 -186V-408H3112L3114 -522H3159Q3195 -524 3212 -536Q3229 -549 3233 -580L3244 -644H3330V-526H3460V-404H3330V-194Q3330 -158 3347 -142Q3364 -125 3398 -125Q3416 -125 3433 -130Q3450 -134 3463 -142V-3Q3432 7 3406 10Q3380 12 3361 12ZM3488 0 3713 -660H3930L4154 0H3990L3828 -541H3815L3652 0ZM3616 -126V-230H4048V-126ZM4201 0V-255L4201 -526H4326L4327 -341H4345Q4352 -412 4371 -455Q4390 -498 4425 -518Q4459 -538 4509 -538Q4519 -538 4531 -537Q4542 -536 4557 -532L4551 -370Q4534 -378 4515 -381Q4497 -385 4482 -385Q4444 -385 4417 -367Q4389 -350 4373 -317Q4357 -283 4352 -234V0ZM4849 14Q4782 14 4731 -4Q4681 -23 4646 -57Q4611 -92 4593 -142Q4575 -191 4575 -253Q4575 -315 4592 -367Q4610 -420 4643 -459Q4677 -497 4726 -519Q4776 -540 4839 -540Q4901 -540 4948 -520Q4996 -499 5027 -460Q5058 -420 5072 -364Q5086 -307 5080 -235L4673 -232V-313L4989 -316L4941 -275Q4948 -326 4935 -359Q4922 -392 4897 -408Q4872 -423 4840 -423Q4803 -423 4776 -404Q4748 -384 4734 -347Q4719 -310 4719 -257Q4719 -173 4755 -135Q4790 -96 4849 -96Q4876 -96 4895 -103Q4913 -111 4925 -123Q4937 -135 4944 -150Q4951 -165 4954 -180L5086 -155Q5080 -119 5063 -88Q5047 -57 5018 -34Q4990 -12 4948 1Q4906 14 4849 14ZM5151 0V-313L5151 -526H5275L5274 -359H5292Q5304 -420 5327 -460Q5351 -500 5388 -520Q5425 -540 5476 -540Q5567 -540 5614 -477Q5661 -414 5661 -279V0H5509V-262Q5509 -341 5486 -377Q5463 -414 5418 -414Q5380 -414 5354 -390Q5328 -366 5315 -325Q5302 -283 5302 -229V0ZM5872 14Q5829 14 5795 -3Q5761 -20 5741 -53Q5721 -86 5721 -135Q5721 -179 5738 -209Q5756 -238 5788 -256Q5821 -274 5866 -286Q5912 -297 5968 -306Q6003 -311 6024 -316Q6045 -321 6055 -331Q6065 -341 6065 -359Q6065 -387 6045 -406Q6025 -425 5984 -425Q5957 -425 5933 -415Q5909 -405 5892 -385Q5876 -365 5870 -334L5736 -369Q5746 -414 5769 -446Q5791 -479 5824 -500Q5857 -521 5899 -530Q5940 -540 5988 -540Q6065 -540 6115 -515Q6164 -489 6189 -436Q6213 -384 6213 -303V-215Q6213 -180 6214 -144Q6215 -108 6217 -72Q6219 -36 6223 0H6090Q6087 -27 6084 -60Q6081 -93 6079 -128H6063Q6050 -89 6024 -56Q5998 -24 5960 -5Q5921 14 5872 14ZM5938 -95Q5956 -95 5976 -102Q5995 -108 6013 -121Q6031 -134 6045 -154Q6060 -174 6067 -199L6066 -271L6089 -268Q6072 -255 6049 -248Q6026 -240 6002 -236Q5977 -232 5953 -227Q5929 -223 5910 -215Q5890 -207 5879 -194Q5868 -181 5868 -158Q5868 -129 5887 -112Q5907 -95 5938 -95Z"/>
+    <text x="25" y="256" font-size="18" font-weight="500" class="body" >Browse prompts by AI model, see the images</text>
+<text x="25" y="281" font-size="18" font-weight="500" class="body" >they produced and share your own prompts.</text>
+    <g class="accent">
+       <svg x="25" y="303" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe" aria-hidden="true">
+<circle cx="12" cy="12" r="10">
+</circle>
+<path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20">
+</path>
+<path d="M2 12h20">
+</path>
+</svg>
+       <text x="55" y="319" font-size="17" font-weight="600" class="" >promptarena.vercel.app</text>
+       <g transform="translate(262 307) scale(0.84)">
+<path d="M1 13 13 1M1 1H13V13" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3"/>
+</g>
+    </g>
+</g>
+<rect x="0.7" y="0.7" width="438.6" height="341.6" rx="20.3" fill="none" stroke-width="1.4" class="line"/>
+</svg>

@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 440 368" width="440" height="368" role="img" aria-label="BrowserMesh | Schedule browser tasks in Web Studio and run them on your own Windows, Linux or Android device.">
+<title>BrowserMesh | Schedule browser tasks in Web Studio and run them on your own Windows, Linux or Android device.</title>
+<style>
+  text{font-family:Arial,Helvetica,sans-serif}
+  .mono{font-family:Consolas,'Liberation Mono',monospace}
+  .ink{fill:#09090b;color:#09090b}
+  .body{fill:#3f3f46;color:#3f3f46}
+  .accent{fill:#6d28d9;color:#6d28d9}
+  .line{stroke:#dfd5f6}
+  .paper{fill:#f8f6ff}
+  .soft{fill:#ede6ff}
+  @media (prefers-color-scheme:dark){
+    .ink{fill:#faf9ff;color:#faf9ff}
+    .body{fill:#ddd9e8;color:#ddd9e8}
+    .accent{fill:#c084fc;color:#c084fc}
+    .line{stroke:#382855}
+    .paper{fill:#110d1e}
+    .soft{fill:#28194a}
+  }
+  .white{fill:#ffffff;color:#fff}
+  .hint{fill:#ddd6fe;color:#ddd6fe}
+  @keyframes travel{to{stroke-dashoffset:-40}}
+  @keyframes tick{0%,15%{stroke-dashoffset:34}35%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:-34}}
+  @keyframes blink{50%{opacity:.25}}
+  @keyframes point{0%,12%,95%,100%{transform:translate(19px,16px)}42%,63%{transform:translate(-2px,-2px)}52%{transform:translate(-5px,-5px)}}
+  @keyframes press{0%,42%,60%,100%{fill:#7c3aed}50%{fill:#4817a1}}
+  @keyframes chart{0%,50%,100%{transform:scaleY(1)}24%{transform:scaleY(.32)}}
+  @keyframes dawn{0%,100%{transform:translateY(13px)}55%{transform:translateY(-10px)}}
+  .sunrise{animation:dawn 8s ease-in-out infinite}
+  .bar{animation:chart 5s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom}
+  .tap{animation:press 5.5s ease-in-out infinite}
+  .travel{animation:travel 3s linear infinite}
+  .tick{stroke-dasharray:34;animation:tick 5s ease-in-out -3s infinite}
+  .blink{animation:blink 1.8s ease-in-out infinite}
+  .point{animation:point 5.5s ease-in-out infinite}
+  @keyframes glint{0%,100%{transform:scale(1)}50%{transform:scale(.65) rotate(20deg)}}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+  .shine{transform-origin:center;transform-box:fill-box;animation:glint 4.2s ease-in-out infinite}
+  .float{animation:bob 5.2s ease-in-out infinite}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<clipPath id="bounds">
+<rect x="0" y="0" width="440" height="368" rx="21" fill="white"/>
+</clipPath>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="2" r="1.3" fill="#a281f3" opacity=".5"/>
+</pattern>
+<linearGradient id="purple" x2="1" y2="1">
+<stop stop-color="#ac64fa"/>
+<stop offset="1" stop-color="#6021d9"/>
+</linearGradient>
+<linearGradient id="feature" x1=".2" y1=".2" x2="1" y2=".6">
+<stop stop-color="#160b30"/>
+<stop offset="1" stop-color="#401685"/>
+</linearGradient>
+</defs>
+<g clip-path="url(#bounds)">
+<rect x="0" y="0" width="440" height="368" rx="21" fill="url(#feature)"/>
+    <rect x="0" y="0" width="440" height="186" rx="0" fill="url(#dots)" opacity=".35"/>
+    <g transform="translate(77 -1) scale(0.8)">
+  <circle cx="178" cy="106" r="105" fill="#7c3aed" opacity=".38"/>
+  <circle cx="178" cy="106" r="115" fill="none" stroke="#c084fc" stroke-width="1.5" stroke-opacity=".36"/>
+  <g transform="translate(38 32) scale(1)">
+   <rect x="0" y="7" width="224" height="153" rx="15" fill="#080313" opacity=".35"/>
+   <rect x="0" y="0" width="224" height="153" rx="15" fill="#1c1333" stroke="#ad8cff" stroke-width="1.8"/>
+   <path d="M1 29H223" fill="none" stroke="#564179" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"/>
+   <circle cx="16" cy="15" r="3.65" fill="#c084fc"/>
+<circle cx="30" cy="15" r="3.65" fill="#ab71fe"/>
+<circle cx="44" cy="15" r="3.65" fill="#7c3aed"/>
+   <rect x="70" y="10" width="131" height="10" rx="5" fill="#39275a"/>
+</g>
+  <svg x="57" y="80" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock-3" aria-hidden="true">
+<circle cx="12" cy="12" r="10">
+</circle>
+<path d="M12 6v6h4">
+</path>
+</svg>
+  <text x="87" y="96" font-size="17" font-weight="600" class="white" >Daily export</text>
+  <path d="M67 115V132Q67 148 82 148H147" fill="none" stroke="#ab8bff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3" stroke-dasharray="4 6" class="travel"/>
+  <circle cx="67" cy="116" r="4" fill="#c084fc"/>
+  <rect x="102" y="128" width="92" height="34" rx="8" fill="#322353" stroke="#7557ae"/>
+  <svg x="112" y="135" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#d8b4fe" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-spreadsheet" aria-hidden="true">
+<path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z">
+</path>
+<path d="M14 2v5a1 1 0 0 0 1 1h5">
+</path>
+<path d="M8 13h2">
+</path>
+<path d="M14 13h2">
+</path>
+<path d="M8 17h2">
+</path>
+<path d="M14 17h2">
+</path>
+</svg>
+  <text x="139" y="151" font-size="17" font-weight="600" class="white mono" >.csv</text>
+  <path d="M204 145H259" fill="none" stroke="#c4a1ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" stroke-dasharray="4 6" class="travel"/>
+  <g transform="translate(228 69) scale(1)">
+     <rect x="1" y="6" width="81" height="140" rx="15" fill="#160930" opacity=".6"/>
+     <rect x="0" y="0" width="81" height="140" rx="15" fill="#0d0817" stroke="#ded5fe" stroke-width="2"/>
+     <rect x="6" y="6" width="69" height="128" rx="10" fill="url(#purple)"/>
+     <rect x="28" y="5" width="25" height="6" rx="3" fill="#0d0817"/>
+     <circle cx="40.5" cy="64" r="27" fill="none" stroke="#fff" stroke-opacity=".34" stroke-width="1.5"/>
+     <circle cx="40.5" cy="64" r="20" fill="#fff"/>
+     <path d="M31 64 38 71 51 56" fill="none" stroke="#7c3aed" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.5" class="tick"/>
+     <rect x="22" y="101" width="37" height="4" rx="2" fill="#f3e8ff"/>
+     <rect x="29" y="110" width="23" height="4" rx="2" fill="#ddd6fe"/>
+  
+</g>
+  <g transform="translate(18 105) scale(1.5)">
+<path d="M0 -10C1.6 -2 2 -1.6 10 0C2 1.6 1.6 2 0 10C-1.6 2 -2 1.6 -10 0C-2 -1.6 -1.6 -2 0 -10Z" fill="#c084fc" class="shine"/>
+</g>
+  <g transform="translate(299 43) scale(1.7)">
+<path d="M0 -10C1.6 -2 2 -1.6 10 0C2 1.6 1.6 2 0 10C-1.6 2 -2 1.6 -10 0C-2 -1.6 -1.6 -2 0 -10Z" fill="#ffc000" class="shine"/>
+</g>
+  <g transform="translate(325 62) scale(0.7)">
+<path d="M0 -10C1.6 -2 2 -1.6 10 0C2 1.6 1.6 2 0 10C-1.6 2 -2 1.6 -10 0C-2 -1.6 -1.6 -2 0 -10Z" fill="white"/>
+</g>
+  <g transform="translate(88 201) scale(0.8)">
+<path d="M0 -10C1.6 -2 2 -1.6 10 0C2 1.6 1.6 2 0 10C-1.6 2 -2 1.6 -10 0C-2 -1.6 -1.6 -2 0 -10Z" fill="white"/>
+</g>
+</g>
+    <path aria-label="BrowserMesh" class="white" transform="translate(24 221) scale(0.037)"  d="M67 0V-660H342Q403 -660 451 -649Q500 -639 534 -618Q569 -596 587 -563Q605 -530 605 -485Q605 -446 588 -416Q572 -386 537 -368Q502 -350 445 -343V-329Q541 -323 586 -282Q632 -242 632 -173Q632 -115 602 -77Q571 -39 513 -20Q454 0 367 0ZM211 -121H363Q424 -121 454 -140Q484 -159 484 -198Q484 -242 447 -264Q411 -286 336 -286H211ZM211 -382H316Q388 -382 423 -402Q457 -423 457 -464Q457 -503 426 -522Q394 -541 331 -541H211ZM707 0V-255L707 -526H832L833 -341H851Q858 -412 877 -455Q896 -498 931 -518Q965 -538 1015 -538Q1025 -538 1037 -537Q1048 -536 1063 -532L1057 -370Q1040 -378 1021 -381Q1003 -385 988 -385Q950 -385 923 -367Q895 -350 879 -317Q863 -283 858 -234V0ZM1349 14Q1270 14 1209 -17Q1149 -48 1115 -110Q1081 -172 1081 -264Q1081 -357 1115 -418Q1150 -480 1211 -510Q1271 -540 1349 -540Q1428 -540 1489 -509Q1549 -478 1584 -417Q1618 -355 1618 -263Q1618 -168 1583 -107Q1547 -45 1486 -16Q1425 14 1349 14ZM1353 -97Q1390 -97 1415 -115Q1441 -132 1453 -168Q1466 -203 1466 -254Q1466 -308 1452 -346Q1439 -383 1412 -403Q1385 -424 1345 -424Q1309 -424 1284 -406Q1258 -388 1245 -353Q1233 -318 1233 -266Q1233 -183 1264 -140Q1296 -97 1353 -97ZM1761 0 1632 -526H1790L1860 -120H1876L1960 -526H2138L2223 -120H2241L2310 -526H2463L2334 0H2128L2053 -397H2037L1965 0ZM2722 14Q2669 14 2625 4Q2582 -6 2550 -25Q2519 -45 2500 -73Q2480 -101 2475 -137L2592 -179Q2597 -157 2614 -137Q2631 -118 2660 -107Q2689 -96 2731 -96Q2773 -96 2797 -108Q2821 -121 2821 -145Q2821 -163 2808 -173Q2795 -183 2770 -191Q2744 -199 2706 -206Q2666 -215 2628 -226Q2589 -237 2556 -255Q2524 -273 2504 -302Q2485 -332 2485 -376Q2485 -426 2511 -462Q2537 -499 2588 -520Q2639 -540 2710 -540Q2775 -540 2825 -523Q2875 -505 2907 -471Q2939 -437 2947 -388L2824 -352Q2821 -376 2806 -394Q2791 -412 2767 -421Q2743 -430 2710 -430Q2669 -430 2647 -417Q2625 -404 2625 -382Q2625 -364 2639 -353Q2654 -342 2681 -334Q2708 -327 2746 -319Q2785 -311 2823 -300Q2861 -290 2892 -272Q2923 -255 2942 -226Q2960 -198 2960 -153Q2960 -101 2932 -64Q2905 -26 2851 -6Q2798 14 2722 14ZM3273 14Q3206 14 3155 -4Q3105 -23 3070 -57Q3035 -92 3017 -142Q2999 -191 2999 -253Q2999 -315 3016 -367Q3034 -420 3067 -459Q3101 -497 3150 -519Q3200 -540 3263 -540Q3325 -540 3372 -520Q3420 -499 3451 -460Q3482 -420 3496 -364Q3510 -307 3504 -235L3097 -232V-313L3413 -316L3365 -275Q3372 -326 3359 -359Q3346 -392 3321 -408Q3296 -423 3264 -423Q3227 -423 3200 -404Q3172 -384 3158 -347Q3143 -310 3143 -257Q3143 -173 3179 -135Q3214 -96 3273 -96Q3300 -96 3319 -103Q3337 -111 3349 -123Q3361 -135 3368 -150Q3375 -165 3378 -180L3510 -155Q3504 -119 3487 -88Q3471 -57 3442 -34Q3414 -12 3372 1Q3330 14 3273 14ZM3575 0V-255L3575 -526H3700L3701 -341H3719Q3726 -412 3745 -455Q3764 -498 3799 -518Q3833 -538 3883 -538Q3893 -538 3905 -537Q3916 -536 3931 -532L3925 -370Q3908 -378 3889 -381Q3871 -385 3856 -385Q3818 -385 3791 -367Q3763 -350 3747 -317Q3731 -283 3726 -234V0ZM3987 0V-660H4213L4386 -173H4391L4560 -660H4776V0H4634L4641 -507H4632L4442 0H4316L4129 -507H4120L4127 0ZM5124 14Q5057 14 5006 -4Q4956 -23 4921 -57Q4886 -92 4868 -142Q4850 -191 4850 -253Q4850 -315 4867 -367Q4885 -420 4918 -459Q4952 -497 5001 -519Q5051 -540 5114 -540Q5176 -540 5223 -520Q5271 -499 5302 -460Q5333 -420 5347 -364Q5361 -307 5355 -235L4948 -232V-313L5264 -316L5216 -275Q5223 -326 5210 -359Q5197 -392 5172 -408Q5147 -423 5115 -423Q5078 -423 5051 -404Q5023 -384 5009 -347Q4994 -310 4994 -257Q4994 -173 5030 -135Q5065 -96 5124 -96Q5151 -96 5170 -103Q5188 -111 5200 -123Q5212 -135 5219 -150Q5226 -165 5229 -180L5361 -155Q5355 -119 5338 -88Q5322 -57 5293 -34Q5265 -12 5223 1Q5181 14 5124 14ZM5645 14Q5592 14 5548 4Q5505 -6 5473 -25Q5442 -45 5423 -73Q5403 -101 5398 -137L5515 -179Q5520 -157 5537 -137Q5554 -118 5583 -107Q5612 -96 5654 -96Q5696 -96 5720 -108Q5744 -121 5744 -145Q5744 -163 5731 -173Q5718 -183 5693 -191Q5667 -199 5629 -206Q5589 -215 5551 -226Q5512 -237 5479 -255Q5447 -273 5427 -302Q5408 -332 5408 -376Q5408 -426 5434 -462Q5460 -499 5511 -520Q5562 -540 5633 -540Q5698 -540 5748 -523Q5798 -505 5830 -471Q5862 -437 5870 -388L5747 -352Q5744 -376 5729 -394Q5714 -412 5690 -421Q5666 -430 5633 -430Q5592 -430 5570 -417Q5548 -404 5548 -382Q5548 -364 5562 -353Q5577 -342 5604 -334Q5631 -327 5669 -319Q5708 -311 5746 -300Q5784 -290 5815 -272Q5846 -255 5865 -226Q5883 -198 5883 -153Q5883 -101 5855 -64Q5828 -26 5774 -6Q5721 14 5645 14ZM5946 0V-322L5946 -713H6097V-555Q6097 -534 6096 -510Q6094 -486 6090 -461Q6087 -436 6083 -411Q6080 -386 6075 -363H6095Q6108 -419 6130 -458Q6152 -498 6186 -519Q6221 -540 6274 -540Q6365 -540 6411 -476Q6456 -412 6456 -280V0H6304V-259Q6304 -338 6281 -376Q6259 -414 6212 -414Q6174 -414 6149 -390Q6124 -367 6111 -325Q6098 -284 6097 -229V0Z"/>
+    <text x="25" y="256" font-size="18" font-weight="500" class="hint" >Schedule browser tasks in Web Studio and</text>
+<text x="25" y="281" font-size="18" font-weight="500" class="hint" >run them on your own Windows, Linux or</text>
+<text x="25" y="306" font-size="18" font-weight="500" class="hint" >Android device.</text>
+    <g class="white">
+       <svg x="25" y="328" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe" aria-hidden="true">
+<circle cx="12" cy="12" r="10">
+</circle>
+<path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20">
+</path>
+<path d="M2 12h20">
+</path>
+</svg>
+       <text x="55" y="344" font-size="17" font-weight="600" class="" >browsermesh.in</text>
+       <g transform="translate(199 332) scale(0.84)">
+<path d="M1 13 13 1M1 1H13V13" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3"/>
+</g>
+    </g>
+</g>
+</svg>

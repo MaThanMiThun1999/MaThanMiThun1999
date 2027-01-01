@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 80 72" width="80" height="72" role="img" aria-label="Email">
+<title>Email</title>
+<style>
+  text{font-family:Arial,Helvetica,sans-serif}
+  .mono{font-family:Consolas,'Liberation Mono',monospace}
+  .ink{fill:#09090b;color:#09090b}
+  .body{fill:#3f3f46;color:#3f3f46}
+  .accent{fill:#6d28d9;color:#6d28d9}
+  .line{stroke:#dfd5f6}
+  .paper{fill:#f8f6ff}
+  .soft{fill:#ede6ff}
+  @media (prefers-color-scheme:dark){
+    .ink{fill:#faf9ff;color:#faf9ff}
+    .body{fill:#ddd9e8;color:#ddd9e8}
+    .accent{fill:#c084fc;color:#c084fc}
+    .line{stroke:#382855}
+    .paper{fill:#110d1e}
+    .soft{fill:#28194a}
+  }
+.stroke{stroke:#cdbaf5}@media(prefers-color-scheme:dark){.stroke{stroke:#604699}}
+</style>
+<circle cx="40" cy="36" r="32" fill="#f3e8ff" class="paper stroke" stroke-width="1.5"/>
+<g class="accent" >
+<svg x="24" y="20" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail" aria-hidden="true">
+<path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7">
+</path>
+<rect x="2" y="4" width="20" height="16" rx="2">
+</rect>
+</svg>
+</g>
+</svg>

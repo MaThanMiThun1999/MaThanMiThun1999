@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 80 72" width="80" height="72" role="img" aria-label="LinkedIn">
+<title>LinkedIn</title>
+<style>
+  text{font-family:Arial,Helvetica,sans-serif}
+  .mono{font-family:Consolas,'Liberation Mono',monospace}
+  .ink{fill:#09090b;color:#09090b}
+  .body{fill:#3f3f46;color:#3f3f46}
+  .accent{fill:#6d28d9;color:#6d28d9}
+  .line{stroke:#dfd5f6}
+  .paper{fill:#f8f6ff}
+  .soft{fill:#ede6ff}
+  @media (prefers-color-scheme:dark){
+    .ink{fill:#faf9ff;color:#faf9ff}
+    .body{fill:#ddd9e8;color:#ddd9e8}
+    .accent{fill:#c084fc;color:#c084fc}
+    .line{stroke:#382855}
+    .paper{fill:#110d1e}
+    .soft{fill:#28194a}
+  }
+.stroke{stroke:#cdbaf5}@media(prefers-color-scheme:dark){.stroke{stroke:#604699}}
+</style>
+<circle cx="40" cy="36" r="32" fill="#f3e8ff" class="paper stroke" stroke-width="1.5"/>
+<g class="accent" >
+<svg x="24" y="20" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" color="currentColor" style="color:currentColor" height="32" width="32" xmlns="http://www.w3.org/2000/svg">
+<path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z">
+</path>
+</svg>
+</g>
+</svg>

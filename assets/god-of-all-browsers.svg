@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 224" width="960" height="224" role="img" aria-label="God of all Browsers | AI agents can switch tabs and click numbered links and buttons in the same Chrome session.">
+<title>God of all Browsers | AI agents can switch tabs and click numbered links and buttons in the same Chrome session.</title>
+<style>
+  text{font-family:Arial,Helvetica,sans-serif}
+  .mono{font-family:Consolas,'Liberation Mono',monospace}
+  .ink{fill:#09090b;color:#09090b}
+  .body{fill:#3f3f46;color:#3f3f46}
+  .accent{fill:#6d28d9;color:#6d28d9}
+  .line{stroke:#dfd5f6}
+  .paper{fill:#f8f6ff}
+  .soft{fill:#ede6ff}
+  @media (prefers-color-scheme:dark){
+    .ink{fill:#faf9ff;color:#faf9ff}
+    .body{fill:#ddd9e8;color:#ddd9e8}
+    .accent{fill:#c084fc;color:#c084fc}
+    .line{stroke:#382855}
+    .paper{fill:#110d1e}
+    .soft{fill:#28194a}
+  }
+  .white{fill:#ffffff;color:#fff}
+  .hint{fill:#ddd6fe;color:#ddd6fe}
+  @keyframes travel{to{stroke-dashoffset:-40}}
+  @keyframes tick{0%,15%{stroke-dashoffset:34}35%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:-34}}
+  @keyframes blink{50%{opacity:.25}}
+  @keyframes point{0%,12%,95%,100%{transform:translate(19px,16px)}42%,63%{transform:translate(-2px,-2px)}52%{transform:translate(-5px,-5px)}}
+  @keyframes press{0%,42%,60%,100%{fill:#7c3aed}50%{fill:#4817a1}}
+  @keyframes chart{0%,50%,100%{transform:scaleY(1)}24%{transform:scaleY(.32)}}
+  @keyframes dawn{0%,100%{transform:translateY(13px)}55%{transform:translateY(-10px)}}
+  .sunrise{animation:dawn 8s ease-in-out infinite}
+  .bar{animation:chart 5s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom}
+  .tap{animation:press 5.5s ease-in-out infinite}
+  .travel{animation:travel 3s linear infinite}
+  .tick{stroke-dasharray:34;animation:tick 5s ease-in-out -3s infinite}
+  .blink{animation:blink 1.8s ease-in-out infinite}
+  .point{animation:point 5.5s ease-in-out infinite}
+  @keyframes glint{0%,100%{transform:scale(1)}50%{transform:scale(.65) rotate(20deg)}}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+  .shine{transform-origin:center;transform-box:fill-box;animation:glint 4.2s ease-in-out infinite}
+  .float{animation:bob 5.2s ease-in-out infinite}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<clipPath id="bounds">
+<rect x="0" y="0" width="960" height="224" rx="24" fill="white"/>
+</clipPath>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="2" r="1.3" fill="#a281f3" opacity=".5"/>
+</pattern>
+<linearGradient id="purple" x2="1" y2="1">
+<stop stop-color="#ac64fa"/>
+<stop offset="1" stop-color="#6021d9"/>
+</linearGradient>
+</defs>
+<g clip-path="url(#bounds)">
+<rect x="0" y="0" width="960" height="224" rx="24" fill="#f8f6ff" class="paper"/>
+    <rect x="581" y="0" width="380" height="224" rx="0" fill="url(#dots)" opacity=".35"/>
+    <g transform="translate(577 -3) scale(1)">
+  <circle cx="186" cy="127" r="131" fill="url(#purple)"/>
+  <g transform="translate(112 25) scale(1)">
+   <rect x="0" y="7" width="199" height="143" rx="15" fill="#080313" opacity=".35"/>
+   <rect x="0" y="0" width="199" height="143" rx="15" fill="#1c1333" stroke="#ad8cff" stroke-width="1.8"/>
+   <path d="M1 29H198" fill="none" stroke="#564179" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"/>
+   <circle cx="16" cy="15" r="3.65" fill="#c084fc"/>
+<circle cx="30" cy="15" r="3.65" fill="#ab71fe"/>
+<circle cx="44" cy="15" r="3.65" fill="#7c3aed"/>
+   <rect x="70" y="10" width="106" height="10" rx="5" fill="#39275a"/>
+</g>
+  <rect x="122" y="64" width="179" height="94" rx="7" fill="#fbfaff"/>
+  <rect x="138" y="76" width="80" height="6" rx="3" fill="#c9bfdf"/>
+  <rect x="138" y="90" width="140" height="5" rx="2" fill="#e9e2f8"/>
+  <rect x="188" y="108" width="94" height="33" rx="6" fill="#7c3aed" class="tap"/>
+  <text x="209" y="130" font-size="16" font-weight="600" class="white" >Sign in</text>
+  <rect x="170" y="104" width="26" height="22" rx="5" fill="#ffc000" stroke="#0d0817" stroke-width="1.5"/>
+  <text x="178" y="121" font-size="16" font-weight="700" class="mono" fill="#0d0817">1</text>
+  <g transform="translate(19 89)">
+    <rect x="0" y="6" width="144" height="107" rx="13" fill="#1e0c43" opacity=".23"/>
+    <rect x="0" y="0" width="144" height="107" rx="13" fill="#0d0817" stroke="#a984ff" stroke-width="1.75"/>
+    <svg x="13" y="9" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-terminal" aria-hidden="true">
+<path d="M12 19h8">
+</path>
+<path d="m4 17 6-6-6-6">
+</path>
+</svg>
+    <text x="40" y="23" font-size="14" font-weight="600" class="white mono" >CLI</text>
+    <path d="M0 33H144" fill="none" stroke="#382d53" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+    <text x="15" y="56" font-size="16" font-weight="500" class="hint mono" >$ snapshot</text>
+    <text x="15" y="76" font-size="16" font-weight="500" class="white mono" >[1] Sign in</text>
+    <text x="15" y="96" font-size="16" font-weight="500" class="hint mono" >$ click 1</text>
+    <rect x="109" y="84" width="7" height="13" rx="1" fill="#c084fc" class="blink"/>
+  </g>
+  <g class="point">
+<g transform="translate(264 132) scale(1.15)">
+<path d="M0 0 8 38 17 28 27 44 36 38 25 23 38 19Z" fill="#7c3aed" stroke="#fff" stroke-width="3.5" stroke-linejoin="round"/>
+</g>
+</g>
+  <g transform="translate(71 56) scale(1.6)">
+<path d="M0 -10C1.6 -2 2 -1.6 10 0C2 1.6 1.6 2 0 10C-1.6 2 -2 1.6 -10 0C-2 -1.6 -1.6 -2 0 -10Z" fill="#9333ea" class="shine"/>
+</g>
+  <g transform="translate(93 37) scale(0.7)">
+<path d="M0 -10C1.6 -2 2 -1.6 10 0C2 1.6 1.6 2 0 10C-1.6 2 -2 1.6 -10 0C-2 -1.6 -1.6 -2 0 -10Z" fill="#c084fc"/>
+</g>
+  <g transform="translate(330 122) scale(1.2)">
+<path d="M0 -10C1.6 -2 2 -1.6 10 0C2 1.6 1.6 2 0 10C-1.6 2 -2 1.6 -10 0C-2 -1.6 -1.6 -2 0 -10Z" fill="#c084fc"/>
+</g>
+</g>
+    <path aria-label="God of all Browsers" class="ink" transform="translate(36 66) scale(0.046)"  d="M328 14Q246 14 182 -24Q118 -62 81 -137Q44 -212 44 -323Q44 -404 65 -469Q86 -533 128 -579Q170 -625 231 -649Q292 -674 373 -674Q435 -674 484 -659Q534 -644 570 -617Q605 -590 624 -552Q644 -515 644 -468L502 -429Q501 -469 483 -496Q465 -523 435 -537Q404 -551 367 -551Q315 -551 278 -527Q241 -503 222 -453Q202 -404 202 -330Q202 -273 213 -231Q225 -190 246 -162Q268 -134 300 -121Q332 -107 373 -107Q416 -107 447 -121Q478 -135 496 -164Q514 -192 516 -235H396V-343H663V-220L663 0H558L559 -170H542Q527 -110 501 -69Q474 -28 432 -7Q389 14 328 14ZM986 14Q907 14 846 -17Q786 -48 752 -110Q718 -172 718 -264Q718 -357 752 -418Q787 -480 848 -510Q908 -540 986 -540Q1065 -540 1126 -509Q1186 -478 1221 -417Q1255 -355 1255 -263Q1255 -168 1220 -107Q1184 -45 1123 -16Q1062 14 986 14ZM990 -97Q1027 -97 1052 -115Q1078 -132 1090 -168Q1103 -203 1103 -254Q1103 -308 1089 -346Q1076 -383 1049 -403Q1022 -424 982 -424Q946 -424 921 -406Q895 -388 882 -353Q870 -318 870 -266Q870 -183 901 -140Q933 -97 990 -97ZM1513 14Q1449 14 1400 -19Q1351 -52 1324 -115Q1296 -177 1296 -265Q1296 -347 1320 -408Q1344 -470 1391 -504Q1438 -539 1506 -539Q1556 -539 1591 -520Q1626 -501 1648 -464Q1671 -427 1684 -372H1705Q1699 -405 1693 -436Q1687 -467 1684 -495Q1681 -523 1681 -545V-713H1833L1832 -247L1833 0H1706L1706 -156H1687Q1676 -98 1653 -60Q1630 -23 1595 -4Q1560 14 1513 14ZM1565 -108Q1595 -108 1617 -122Q1639 -135 1653 -157Q1667 -178 1674 -204Q1681 -230 1681 -254V-272Q1681 -292 1676 -313Q1671 -334 1661 -352Q1651 -371 1637 -386Q1622 -400 1603 -409Q1585 -417 1562 -417Q1528 -417 1504 -397Q1480 -378 1467 -343Q1454 -308 1454 -263Q1454 -217 1467 -182Q1481 -147 1506 -128Q1531 -108 1565 -108ZM2365 14Q2286 14 2225 -17Q2165 -48 2131 -110Q2097 -172 2097 -264Q2097 -357 2131 -418Q2166 -480 2227 -510Q2287 -540 2365 -540Q2444 -540 2505 -509Q2565 -478 2600 -417Q2634 -355 2634 -263Q2634 -168 2599 -107Q2563 -45 2502 -16Q2441 14 2365 14ZM2369 -97Q2406 -97 2431 -115Q2457 -132 2469 -168Q2482 -203 2482 -254Q2482 -308 2468 -346Q2455 -383 2428 -403Q2401 -424 2361 -424Q2325 -424 2300 -406Q2274 -388 2261 -353Q2249 -318 2249 -266Q2249 -183 2280 -140Q2312 -97 2369 -97ZM2741 0V-332H2660V-442L2805 -435V-452Q2765 -460 2740 -478Q2716 -497 2705 -522Q2695 -547 2695 -575Q2695 -619 2717 -651Q2740 -682 2781 -700Q2822 -717 2877 -717Q2923 -717 2961 -706Q2999 -694 3024 -676L3014 -539Q2989 -557 2959 -568Q2930 -578 2903 -578Q2873 -578 2854 -563Q2835 -548 2835 -514Q2835 -490 2845 -476Q2856 -462 2872 -456Q2889 -450 2907 -449H3022L3022 -332H2889V0ZM3393 14Q3350 14 3316 -3Q3282 -20 3262 -53Q3242 -86 3242 -135Q3242 -179 3259 -209Q3277 -238 3309 -256Q3342 -274 3387 -286Q3433 -297 3489 -306Q3524 -311 3545 -316Q3566 -321 3576 -331Q3586 -341 3586 -359Q3586 -387 3566 -406Q3546 -425 3505 -425Q3478 -425 3454 -415Q3430 -405 3413 -385Q3397 -365 3391 -334L3257 -369Q3267 -414 3290 -446Q3312 -479 3345 -500Q3378 -521 3420 -530Q3461 -540 3509 -540Q3586 -540 3636 -515Q3685 -489 3710 -436Q3734 -384 3734 -303V-215Q3734 -180 3735 -144Q3736 -108 3738 -72Q3740 -36 3744 0H3611Q3608 -27 3605 -60Q3602 -93 3600 -128H3584Q3571 -89 3545 -56Q3519 -24 3481 -5Q3442 14 3393 14ZM3459 -95Q3477 -95 3497 -102Q3516 -108 3534 -121Q3552 -134 3566 -154Q3581 -174 3588 -199L3587 -271L3610 -268Q3593 -255 3570 -248Q3547 -240 3523 -236Q3498 -232 3474 -227Q3450 -223 3431 -215Q3411 -207 3400 -194Q3389 -181 3389 -158Q3389 -129 3408 -112Q3428 -95 3459 -95ZM3822 0V-713H3971V0ZM4065 0V-713H4214V0ZM4512 0V-660H4787Q4848 -660 4896 -649Q4945 -639 4979 -618Q5014 -596 5032 -563Q5050 -530 5050 -485Q5050 -446 5033 -416Q5017 -386 4982 -368Q4947 -350 4890 -343V-329Q4986 -323 5031 -282Q5077 -242 5077 -173Q5077 -115 5047 -77Q5016 -39 4958 -20Q4899 0 4812 0ZM4656 -121H4808Q4869 -121 4899 -140Q4929 -159 4929 -198Q4929 -242 4892 -264Q4856 -286 4781 -286H4656ZM4656 -382H4761Q4833 -382 4868 -402Q4902 -423 4902 -464Q4902 -503 4871 -522Q4839 -541 4776 -541H4656ZM5152 0V-255L5152 -526H5277L5278 -341H5296Q5303 -412 5322 -455Q5341 -498 5376 -518Q5410 -538 5460 -538Q5470 -538 5482 -537Q5493 -536 5508 -532L5502 -370Q5485 -378 5466 -381Q5448 -385 5433 -385Q5395 -385 5368 -367Q5340 -350 5324 -317Q5308 -283 5303 -234V0ZM5794 14Q5715 14 5654 -17Q5594 -48 5560 -110Q5526 -172 5526 -264Q5526 -357 5560 -418Q5595 -480 5656 -510Q5716 -540 5794 -540Q5873 -540 5934 -509Q5994 -478 6029 -417Q6063 -355 6063 -263Q6063 -168 6028 -107Q5992 -45 5931 -16Q5870 14 5794 14ZM5798 -97Q5835 -97 5860 -115Q5886 -132 5898 -168Q5911 -203 5911 -254Q5911 -308 5897 -346Q5884 -383 5857 -403Q5830 -424 5790 -424Q5754 -424 5729 -406Q5703 -388 5690 -353Q5678 -318 5678 -266Q5678 -183 5709 -140Q5741 -97 5798 -97ZM6206 0 6077 -526H6235L6305 -120H6321L6405 -526H6583L6668 -120H6686L6755 -526H6908L6779 0H6573L6498 -397H6482L6410 0ZM7167 14Q7114 14 7070 4Q7027 -6 6995 -25Q6964 -45 6945 -73Q6925 -101 6920 -137L7037 -179Q7042 -157 7059 -137Q7076 -118 7105 -107Q7134 -96 7176 -96Q7218 -96 7242 -108Q7266 -121 7266 -145Q7266 -163 7253 -173Q7240 -183 7215 -191Q7189 -199 7151 -206Q7111 -215 7073 -226Q7034 -237 7001 -255Q6969 -273 6949 -302Q6930 -332 6930 -376Q6930 -426 6956 -462Q6982 -499 7033 -520Q7084 -540 7155 -540Q7220 -540 7270 -523Q7320 -505 7352 -471Q7384 -437 7392 -388L7269 -352Q7266 -376 7251 -394Q7236 -412 7212 -421Q7188 -430 7155 -430Q7114 -430 7092 -417Q7070 -404 7070 -382Q7070 -364 7084 -353Q7099 -342 7126 -334Q7153 -327 7191 -319Q7230 -311 7268 -300Q7306 -290 7337 -272Q7368 -255 7387 -226Q7405 -198 7405 -153Q7405 -101 7377 -64Q7350 -26 7296 -6Q7243 14 7167 14ZM7718 14Q7651 14 7600 -4Q7550 -23 7515 -57Q7480 -92 7462 -142Q7444 -191 7444 -253Q7444 -315 7461 -367Q7479 -420 7512 -459Q7546 -497 7595 -519Q7645 -540 7708 -540Q7770 -540 7817 -520Q7865 -499 7896 -460Q7927 -420 7941 -364Q7955 -307 7949 -235L7542 -232V-313L7858 -316L7810 -275Q7817 -326 7804 -359Q7791 -392 7766 -408Q7741 -423 7709 -423Q7672 -423 7645 -404Q7617 -384 7603 -347Q7588 -310 7588 -257Q7588 -173 7624 -135Q7659 -96 7718 -96Q7745 -96 7764 -103Q7782 -111 7794 -123Q7806 -135 7813 -150Q7820 -165 7823 -180L7955 -155Q7949 -119 7932 -88Q7916 -57 7887 -34Q7859 -12 7817 1Q7775 14 7718 14ZM8020 0V-255L8020 -526H8145L8146 -341H8164Q8171 -412 8190 -455Q8209 -498 8244 -518Q8278 -538 8328 -538Q8338 -538 8350 -537Q8361 -536 8376 -532L8370 -370Q8353 -378 8334 -381Q8316 -385 8301 -385Q8263 -385 8236 -367Q8208 -350 8192 -317Q8176 -283 8171 -234V0ZM8638 14Q8585 14 8541 4Q8498 -6 8466 -25Q8435 -45 8416 -73Q8396 -101 8391 -137L8508 -179Q8513 -157 8530 -137Q8547 -118 8576 -107Q8605 -96 8647 -96Q8689 -96 8713 -108Q8737 -121 8737 -145Q8737 -163 8724 -173Q8711 -183 8686 -191Q8660 -199 8622 -206Q8582 -215 8544 -226Q8505 -237 8472 -255Q8440 -273 8420 -302Q8401 -332 8401 -376Q8401 -426 8427 -462Q8453 -499 8504 -520Q8555 -540 8626 -540Q8691 -540 8741 -523Q8791 -505 8823 -471Q8855 -437 8863 -388L8740 -352Q8737 -376 8722 -394Q8707 -412 8683 -421Q8659 -430 8626 -430Q8585 -430 8563 -417Q8541 -404 8541 -382Q8541 -364 8555 -353Q8570 -342 8597 -334Q8624 -327 8662 -319Q8701 -311 8739 -300Q8777 -290 8808 -272Q8839 -255 8858 -226Q8876 -198 8876 -153Q8876 -101 8848 -64Q8821 -26 8767 -6Q8714 14 8638 14Z"/>
+    <text x="37" y="112" font-size="21.5" font-weight="500" class="body" >AI agents can switch tabs and click numbered</text>
+<text x="37" y="142" font-size="21.5" font-weight="500" class="body" >links and buttons in the same Chrome session.</text>
+    <g class="accent">
+       <svg x="37" y="176" stroke="currentColor" fill="currentColor" stroke-width="0" role="img" viewBox="0 0 24 24" color="currentColor" style="color:currentColor" height="20" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12">
+</path>
+</svg>
+       <text x="67" y="192" font-size="17" font-weight="600" class="" >View on GitHub</text>
+       <g transform="translate(203 180) scale(0.84)">
+<path d="M1 13 13 1M1 1H13V13" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3"/>
+</g>
+    </g>
+</g>
+<rect x="0.7" y="0.7" width="958.6" height="222.6" rx="23.3" fill="none" stroke-width="1.4" class="line"/>
+</svg>

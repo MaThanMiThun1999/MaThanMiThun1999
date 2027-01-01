@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 224" width="960" height="224" role="img" aria-label="Bionix | Keep the short link you printed on a poster. Change its destination and track clicks.">
+<title>Bionix | Keep the short link you printed on a poster. Change its destination and track clicks.</title>
+<style>
+  text{font-family:Arial,Helvetica,sans-serif}
+  .mono{font-family:Consolas,'Liberation Mono',monospace}
+  .ink{fill:#09090b;color:#09090b}
+  .body{fill:#3f3f46;color:#3f3f46}
+  .accent{fill:#6d28d9;color:#6d28d9}
+  .line{stroke:#dfd5f6}
+  .paper{fill:#f8f6ff}
+  .soft{fill:#ede6ff}
+  @media (prefers-color-scheme:dark){
+    .ink{fill:#faf9ff;color:#faf9ff}
+    .body{fill:#ddd9e8;color:#ddd9e8}
+    .accent{fill:#c084fc;color:#c084fc}
+    .line{stroke:#382855}
+    .paper{fill:#110d1e}
+    .soft{fill:#28194a}
+  }
+  .white{fill:#ffffff;color:#fff}
+  .hint{fill:#ddd6fe;color:#ddd6fe}
+  .bar{transform-box:fill-box;transform-origin:bottom}
+  .tick{stroke-dasharray:34;}
+  .shine{transform-origin:center;transform-box:fill-box;}
+  @media (prefers-reduced-motion:reduce){*{}}
+</style>
+<defs>
+<clipPath id="bounds">
+<rect x="0" y="0" width="960" height="224" rx="24" fill="white"/>
+</clipPath>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="2" r="1.3" fill="#a281f3" opacity=".5"/>
+</pattern>
+<linearGradient id="purple" x2="1" y2="1">
+<stop stop-color="#ac64fa"/>
+<stop offset="1" stop-color="#6021d9"/>
+</linearGradient>
+</defs>
+<g clip-path="url(#bounds)">
+<rect x="0" y="0" width="960" height="224" rx="24" fill="#f8f6ff" class="paper"/>
+    <rect x="581" y="0" width="380" height="224" rx="0" fill="url(#dots)" opacity=".35"/>
+    <g transform="translate(577 -3) scale(1)">
+  <circle cx="180" cy="140" r="137" fill="url(#purple)"/>
+  <g transform="rotate(-8 134 118)">
+    <rect x="85" y="23" width="107" height="189" rx="19" fill="#170d29" stroke="#ad8cff" stroke-width="2"/>
+    <rect x="92" y="30" width="93" height="175" rx="13" fill="#f9f4ff"/>
+    <rect x="122" y="28" width="32" height="9" rx="4" fill="#170d29"/>
+    <circle cx="138" cy="68" r="19" fill="#ddd6fe"/>
+    <svg x="126" y="55" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#6d28d9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-round lucide-user-2" aria-hidden="true">
+<circle cx="12" cy="8" r="5">
+</circle>
+<path d="M20 21a8 8 0 0 0-16 0">
+</path>
+</svg>
+    <rect x="115" y="94" width="46" height="5" rx="2.5" fill="#5d4287"/>
+    <rect x="103" y="111" width="70" height="18" rx="9" fill="#7c3aed"/>
+<rect x="121" y="118" width="34" height="4" rx="2" fill="#fff"/>
+<rect x="103" y="136" width="70" height="18" rx="9" fill="#ddd6fe"/>
+<rect x="121" y="143" width="34" height="4" rx="2" fill="#a289eb"/>
+<rect x="103" y="161" width="70" height="18" rx="9" fill="#ddd6fe"/>
+<rect x="121" y="168" width="34" height="4" rx="2" fill="#a289eb"/>
+    <rect x="123" y="194" width="30" height="4" rx="2" fill="#483666"/>
+  </g>
+  <g class="float">
+    <rect x="156" y="85" width="149" height="100" rx="14" fill="#170d29" opacity=".25"/>
+    <rect x="156" y="80" width="149" height="100" rx="14" fill="#170d29" stroke="#ae84f9" stroke-width="1.6"/>
+    <text x="174" y="109" font-size="17" font-weight="600" class="white" >Clicks</text>
+    <svg x="265" y="92" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mouse-pointer-click" aria-hidden="true">
+<path d="M14 4.1 12 6">
+</path>
+<path d="m5.1 8-2.9-.8">
+</path>
+<path d="m6 12-1.9 2">
+</path>
+<path d="M7.2 2.2 8 5.1">
+</path>
+<path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z">
+</path>
+</svg>
+    <rect x="174" y="150" width="11" height="11" rx="3" fill="#8b5cf6" class="bar" />
+<rect x="191" y="135" width="11" height="26" rx="3" fill="#8b5cf6" class="bar" />
+<rect x="208" y="143" width="11" height="18" rx="3" fill="#8b5cf6" class="bar" />
+<rect x="225" y="125" width="11" height="36" rx="3" fill="#c084fc" class="bar" />
+<rect x="242" y="139" width="11" height="22" rx="3" fill="#8b5cf6" class="bar" />
+<rect x="259" y="130" width="11" height="31" rx="3" fill="#8b5cf6" class="bar" />
+<rect x="276" y="118" width="11" height="43" rx="3" fill="#ffc000" class="bar" />
+  </g>
+  <g transform="translate(217 31) scale(1)">
+<rect x="0" y="0" width="76" height="33" rx="16.5" fill="#f3e8ff" stroke="#bb9af9" stroke-width="1.6"/>
+<svg x="20" y="0" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#6d28d9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-link-horizontal lucide-link-2" aria-hidden="true">
+<path d="M9 17H7A5 5 0 0 1 7 7h2">
+</path>
+<path d="M15 7h2a5 5 0 1 1 0 10h-2">
+</path>
+<line x1="8" x2="16" y1="12" y2="12">
+</line>
+</svg>
+</g>
+  <g transform="translate(43 116) scale(1.6)">
+<path d="M0 -10C1.6 -2 2 -1.6 10 0C2 1.6 1.6 2 0 10C-1.6 2 -2 1.6 -10 0C-2 -1.6 -1.6 -2 0 -10Z" fill="#c084fc" class="shine"/>
+</g>
+  <g transform="translate(58 70) scale(0.8)">
+<path d="M0 -10C1.6 -2 2 -1.6 10 0C2 1.6 1.6 2 0 10C-1.6 2 -2 1.6 -10 0C-2 -1.6 -1.6 -2 0 -10Z" fill="#9333ea"/>
+</g>
+  <g transform="translate(310 55) scale(1)">
+<path d="M0 -10C1.6 -2 2 -1.6 10 0C2 1.6 1.6 2 0 10C-1.6 2 -2 1.6 -10 0C-2 -1.6 -1.6 -2 0 -10Z" fill="#ffc000" class="shine"/>
+</g>
+</g>
+    <path aria-label="Bionix" class="ink" transform="translate(36 66) scale(0.046)"  d="M67 0V-660H342Q403 -660 451 -649Q500 -639 534 -618Q569 -596 587 -563Q605 -530 605 -485Q605 -446 588 -416Q572 -386 537 -368Q502 -350 445 -343V-329Q541 -323 586 -282Q632 -242 632 -173Q632 -115 602 -77Q571 -39 513 -20Q454 0 367 0ZM211 -121H363Q424 -121 454 -140Q484 -159 484 -198Q484 -242 447 -264Q411 -286 336 -286H211ZM211 -382H316Q388 -382 423 -402Q457 -423 457 -464Q457 -503 426 -522Q394 -541 331 -541H211ZM707 0V-526H858V0ZM783 -597Q739 -597 716 -615Q693 -634 693 -669Q693 -705 716 -723Q739 -742 783 -742Q827 -742 851 -723Q874 -705 874 -669Q874 -634 851 -616Q827 -597 783 -597ZM1193 14Q1114 14 1053 -17Q993 -48 959 -110Q925 -172 925 -264Q925 -357 959 -418Q994 -480 1055 -510Q1115 -540 1193 -540Q1272 -540 1333 -509Q1393 -478 1428 -417Q1462 -355 1462 -263Q1462 -168 1427 -107Q1391 -45 1330 -16Q1269 14 1193 14ZM1197 -97Q1234 -97 1259 -115Q1285 -132 1297 -168Q1310 -203 1310 -254Q1310 -308 1296 -346Q1283 -383 1256 -403Q1229 -424 1189 -424Q1153 -424 1128 -406Q1102 -388 1089 -353Q1077 -318 1077 -266Q1077 -183 1108 -140Q1140 -97 1197 -97ZM1529 0V-313L1529 -526H1653L1652 -359H1670Q1682 -420 1705 -460Q1729 -500 1766 -520Q1803 -540 1854 -540Q1945 -540 1992 -477Q2039 -414 2039 -279V0H1887V-262Q1887 -341 1864 -377Q1841 -414 1796 -414Q1758 -414 1732 -390Q1706 -366 1693 -325Q1680 -283 1680 -229V0ZM2125 0V-526H2276V0ZM2201 -597Q2157 -597 2134 -615Q2111 -634 2111 -669Q2111 -705 2134 -723Q2157 -742 2201 -742Q2245 -742 2269 -723Q2292 -705 2292 -669Q2292 -634 2269 -616Q2245 -597 2201 -597ZM2321 0 2494 -263 2322 -526H2496L2587 -333H2603L2693 -526H2866L2695 -263L2868 0H2694L2603 -194H2587L2496 0Z"/>
+    <text x="37" y="112" font-size="21.5" font-weight="500" class="body" >Keep the short link you printed on a poster.</text>
+<text x="37" y="142" font-size="21.5" font-weight="500" class="body" >Change its destination and track clicks.</text>
+    <g class="accent">
+       <svg x="37" y="176" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe" aria-hidden="true">
+<circle cx="12" cy="12" r="10">
+</circle>
+<path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20">
+</path>
+<path d="M2 12h20">
+</path>
+</svg>
+       <text x="67" y="192" font-size="17" font-weight="600" class="" >bionix.vercel.app</text>
+       <g transform="translate(218 180) scale(0.84)">
+<path d="M1 13 13 1M1 1H13V13" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3"/>
+</g>
+    </g>
+</g>
+<rect x="0.7" y="0.7" width="958.6" height="222.6" rx="23.3" fill="none" stroke-width="1.4" class="line"/>
+</svg>
