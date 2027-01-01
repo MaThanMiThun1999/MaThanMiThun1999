@@ -28,7 +28,7 @@
   </picture></a>
 </p>
 
-## <img src="assets/intro.svg" width="31" height="30" align="left" alt=""> About me
+## <img src="assets/intro.svg" width="24" height="28" align="top" alt=""> About me
 
 **I’m Mathanraj Murugesan**, a full-stack developer and AI engineer from Tiruchengode, Tamil Nadu. I build web apps with React, Next.js and Node.js, and I make tools that let AI agents work in a browser.
 
@@ -38,7 +38,7 @@ I created **[BrowserMesh](https://www.browsermesh.in/)** so teams can schedule a
 - **How I work** — I design interfaces in Figma, build TypeScript APIs and deploy with Docker and AWS.
 - **Availability** — I can start immediately and work remotely with teams worldwide. I speak Tamil and English.
 
-## <img src="assets/tools.svg" width="31" height="30" align="left" alt=""> Technical skills
+## <img src="assets/tools.svg" width="24" height="28" align="top" alt=""> Technical skills
 
 <p>
   <picture>
@@ -51,7 +51,7 @@ I created **[BrowserMesh](https://www.browsermesh.in/)** so teams can schedule a
   </picture>
 </p>
 
-## <img src="assets/projects.svg" width="31" height="30" align="left" alt=""> Projects I built solo
+## <img src="assets/projects.svg" width="24" height="28" align="top" alt=""> Projects I built solo
 
 <p>
   <a href="https://www.browsermesh.in/">
@@ -143,7 +143,7 @@ A poster and a newsletter can each have their own code, even if they lead to the
 
 Also on GitHub, my [HR management system](https://github.com/MaThanMiThun1999/HR-Management-System) brings employee records, attendance and payroll into one React dashboard.
 
-## <img src="assets/writing.svg" width="31" height="30" align="left" alt=""> From my blog
+## <img src="assets/writing.svg" width="24" height="28" align="top" alt=""> From my blog
 
 **[Connecting AI agents to a browser with MCP](https://www.mathanraj.dev/blog/connect-ai-agents-browser-automation-mcp)**<br>
 I walk through a small Playwright tool that counts rows on a page and show how to check its answer before connecting an agent.
@@ -154,12 +154,12 @@ Try a Node.js checkout that recognizes a retry after a lost response and avoids 
 **[Building a URL shortener with click analytics](https://www.mathanraj.dev/blog/build-url-shortener-click-analytics)**<br>
 Run a redirect server locally and see which requests count as clicks, including what happens when the same visitor comes back.
 
-## <img src="assets/background.svg" width="31" height="30" align="left" alt=""> Education
+## <img src="assets/background.svg" width="24" height="28" align="top" alt=""> Education
 
 - **B.E. in Computer Science and Engineering** · Sengunthar Engineering College, 2024
 - **Diploma in Computer Engineering** · K.S. Rangasamy Institute of Technology, 2019
 
-## <img src="assets/after-hours.svg" width="31" height="30" align="left" alt=""> Off the clock
+## <img src="assets/after-hours.svg" width="24" height="28" align="top" alt=""> Off the clock
 
 Music and local travel both found their way into my early work. I designed the **IMusiQ** music player interface and built an [Android guide to local sights](https://github.com/MaThanMiThun1999/Android_App/tree/master/Tourism_App).
 
@@ -195,7 +195,7 @@ Music and local travel both found their way into my early work. I designed the *
   <img src="assets/horizon.svg" width="100%" alt="One less click. One more sunset.">
 </picture>
 
-## <img src="assets/say-hi.svg" width="31" height="30" align="left" alt=""> Say hi
+## <img src="assets/say-hi.svg" width="24" height="28" align="top" alt=""> Say hi
 
 I’m open to **full-stack roles and project collaborations**. Got a browser task you keep doing by hand? [Send me the steps](https://www.mathanraj.dev/go/whatsapp) in Tamil or English.
 
